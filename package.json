@@ -1,0 +1,43 @@
+{
+  "name": "local-takeout-optimizer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "外卖比价找券",
+      "en": "Takeout deals"
+    },
+    "icon": "wallet",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "takeout-strip",
+          "icon": "wallet",
+          "panel": "takeout-panel"
+        }
+      ],
+      "panels": [
+        {
+          "id": "takeout-panel",
+          "title": {
+            "zh": "外卖比价与优惠券",
+            "en": "Takeout deals"
+          },
+          "icon": "wallet",
+          "placement": ["session.tab", "features"]
+        }
+      ]
+    }
+  }
+}
